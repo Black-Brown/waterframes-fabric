@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+   "minecraft:note_block",
+   "waterframes:frame"
+  ],
+  "result": {
+    "id": "waterframes:tv_box",
+    "item": "waterframes:tv_box",
+    "count": 1
+  }
+}

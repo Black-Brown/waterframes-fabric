@@ -1,0 +1,11 @@
+accessWidener	v2	intermediary
+accessible	class	net/minecraft/class_1921$class_4688
+accessible	class	net/minecraft/class_4668$class_4683
+accessible	class	net/minecraft/class_2591$class_5559
+accessible	class	net/minecraft/class_2591
+accessible	field	net/minecraft/class_1297	field_6002	Lnet/minecraft/class_1937;
+accessible	field	net/minecraft/class_2586	field_11863	Lnet/minecraft/class_1937;
+accessible	field	net/minecraft/class_304	field_1655	Lnet/minecraft/class_3675$class_306;
+extendable	method	net/minecraft/class_2248	method_9590	(Lnet/minecraft/class_2680;)V
+accessible	method	net/minecraft/class_2591	<init>	(Lnet/minecraft/class_2591$class_5559;Ljava/util/Set;)V
+accessible	method	net/minecraft/class_2960	<init>	(Ljava/lang/String;Ljava/lang/String;)V

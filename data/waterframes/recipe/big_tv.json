@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "iIi",
+    "iGi",
+    "iRi"
+  ],
+  "key": {
+    "i": "minecraft:iron_ingot",
+    "I": "minecraft:iron_block",
+    "G": "minecraft:tinted_glass",
+    "R": "waterframes:remote"
+  },
+  "result": {
+    "id": "waterframes:big_tv",
+    "item": "waterframes:big_tv",
+    "count": 1
+  }
+}

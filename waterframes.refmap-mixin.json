@@ -1,0 +1,50 @@
+{
+  "mappings": {
+    "me/srrapero720/waterframes/mixin/impl/ArgumentTypeMixin": {
+      "bootstrap": "Lnet/minecraft/class_2316;method_10015(Lnet/minecraft/class_2378;)Lnet/minecraft/class_2314;"
+    },
+    "me/srrapero720/waterframes/mixin/impl/DeltaTrackerTimerMixin": {
+      "Lnet/minecraft/client/DeltaTracker$Timer;deltaTickResidual:F": "Lnet/minecraft/class_9779$class_9781;field_51959:F",
+      "Lnet/minecraft/client/DeltaTracker$Timer;pausedDeltaTickResidual:F": "Lnet/minecraft/class_9779$class_9781;field_51961:F",
+      "pause": "Lnet/minecraft/class_9779$class_9781;method_60643()V",
+      "unPause": "Lnet/minecraft/class_9779$class_9781;method_60645()V"
+    },
+    "me/srrapero720/waterframes/mixin/impl/MinecraftMixin": {
+      "Lnet/minecraft/client/Minecraft;level:Lnet/minecraft/client/multiplayer/ClientLevel;": "Lnet/minecraft/class_310;field_1687:Lnet/minecraft/class_638;",
+      "clearClientLevel": "Lnet/minecraft/class_310;method_52703(Lnet/minecraft/class_437;)V",
+      "setLevel": "Lnet/minecraft/class_310;method_1481(Lnet/minecraft/class_638;Lnet/minecraft/class_434$class_9678;)V"
+    },
+    "me/srrapero720/waterframes/mixin/impl/MinecraftServerMixin": {
+      "Lnet/minecraft/Util;getNanos()J": "Lnet/minecraft/class_156;method_648()J",
+      "runServer": "Lnet/minecraft/server/MinecraftServer;method_29741()V"
+    },
+    "me/srrapero720/waterframes/mixin/impl/RedstoneWireBlockMixin": {
+      "shouldConnectTo(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/core/Direction;)Z": "Lnet/minecraft/class_2457;method_10482(Lnet/minecraft/class_2680;Lnet/minecraft/class_2350;)Z"
+    }
+  },
+  "data": {
+    "named:intermediary": {
+      "me/srrapero720/waterframes/mixin/impl/ArgumentTypeMixin": {
+        "bootstrap": "Lnet/minecraft/class_2316;method_10015(Lnet/minecraft/class_2378;)Lnet/minecraft/class_2314;"
+      },
+      "me/srrapero720/waterframes/mixin/impl/DeltaTrackerTimerMixin": {
+        "Lnet/minecraft/client/DeltaTracker$Timer;deltaTickResidual:F": "Lnet/minecraft/class_9779$class_9781;field_51959:F",
+        "Lnet/minecraft/client/DeltaTracker$Timer;pausedDeltaTickResidual:F": "Lnet/minecraft/class_9779$class_9781;field_51961:F",
+        "pause": "Lnet/minecraft/class_9779$class_9781;method_60643()V",
+        "unPause": "Lnet/minecraft/class_9779$class_9781;method_60645()V"
+      },
+      "me/srrapero720/waterframes/mixin/impl/MinecraftMixin": {
+        "Lnet/minecraft/client/Minecraft;level:Lnet/minecraft/client/multiplayer/ClientLevel;": "Lnet/minecraft/class_310;field_1687:Lnet/minecraft/class_638;",
+        "clearClientLevel": "Lnet/minecraft/class_310;method_52703(Lnet/minecraft/class_437;)V",
+        "setLevel": "Lnet/minecraft/class_310;method_1481(Lnet/minecraft/class_638;Lnet/minecraft/class_434$class_9678;)V"
+      },
+      "me/srrapero720/waterframes/mixin/impl/MinecraftServerMixin": {
+        "Lnet/minecraft/Util;getNanos()J": "Lnet/minecraft/class_156;method_648()J",
+        "runServer": "Lnet/minecraft/server/MinecraftServer;method_29741()V"
+      },
+      "me/srrapero720/waterframes/mixin/impl/RedstoneWireBlockMixin": {
+        "shouldConnectTo(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/core/Direction;)Z": "Lnet/minecraft/class_2457;method_10482(Lnet/minecraft/class_2680;Lnet/minecraft/class_2350;)Z"
+      }
+    }
+  }
+}

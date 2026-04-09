@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "##A",
+    "#GA",
+    "#RA"
+  ],
+  "key": {
+    "#": "minecraft:iron_block",
+    "A": "minecraft:amethyst_shard",
+    "G": "minecraft:glowstone",
+    "R": "waterframes:remote"
+  },
+  "result": {
+    "id": "waterframes:projector",
+    "item": "waterframes:projector",
+    "count": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+        "iGi",
+        "iTi",
+        "iSi"
+    ],
+    "key": {
+        "i": "minecraft:iron_ingot",
+        "G": "minecraft:glowstone",
+        "T": "minecraft:tinted_glass",
+        "S": "waterframes:remote"
+    },
+    "result": {
+        "id": "waterframes:frame",
+        "item": "waterframes:frame",
+        "count": 1
+    }
+}

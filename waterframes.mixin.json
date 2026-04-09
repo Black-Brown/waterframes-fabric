@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "compatibilityLevel": "JAVA_21",
+  "package": "me.srrapero720.waterframes.mixin.impl",
+  "refmap": "waterframes.refmap-mixin.json",
+  "plugin": "me.srrapero720.waterframes.mixin.MixinPlugin",
+  "minVersion": "0.8.5",
+  "client": [
+    "DeltaTrackerTimerMixin",
+    "MinecraftMixin"
+  ],
+  "mixins": [
+    "ArgumentTypeMixin",
+    "MinecraftServerMixin",
+    "RedstoneWireBlockMixin"
+  ]
+}

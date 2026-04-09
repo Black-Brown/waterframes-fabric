@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "waterframes",
+  "version": "2.1.22",
+  "name": "WaterFrames",
+  "description": "Display custom video and pictures in your world.",
+  "authors": [
+    "SrRapero720"
+  ],
+  "contact": {
+    "homepage": "https://www.curseforge.com/minecraft/mc-mods/waterframes",
+    "sources": "https://github.com/SrRapero720/waterframes",
+    "issues": "https://github.com/SrRapero720/waterframes/issues"
+  },
+  "license": "All-Rights-Reserved",
+  "icon": "pack.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "me.srrapero720.waterframes.WaterFrames"
+    ],
+    "client": [
+      "me.srrapero720.waterframes.WaterFramesClient"
+    ]
+  },
+  "mixins": [
+    "waterframes.mixin.json"
+  ],
+  "accessWidener": "waterframes.accesswidener",
+  "depends": {
+    "fabricloader": ">=0.15",
+    "minecraft": "~1.21.8",
+    "java": ">=17",
+    "fabric-api": "*",
+    "creativecore": ">=2.14.7"
+  }
+}
